@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OGB LIGHTINGS | Luxury Lighting Store</title>
+
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #111;
+color: white;
+}
+
+header {
+background: #080808;
+padding: 20px;
+text-align: center;
+border-bottom: 2px solid #c6a15b;
+}
+
+.logo {
+color: #d8b56d;
+font-size: 28px;
+font-weight: bold;
+}
+
+header p {
+color: #aaa;
+margin-top: 8px;
+}
+
+nav {
+background: #191919;
+padding: 15px;
+text-align: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+font-size: 14px;
+}
+
+.hero {
+min-height: 420px;
+background: linear-gradient(#0008,#0009),
+url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200');
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 25px;
+}
+
+.hero h1 {
+font-size: 38px;
+color: #e8c477;
+}
+
+.hero p {
+margin: 15px 0;
+font-size: 17px;
+}
+
+button {
+background: #c6a15b;
+color: black;
+border: none;
+padding: 13px 22px;
+font-weight: bold;
+cursor: pointer;
+border-radius: 4px;
+}
+
+.section {
+padding: 45px 18px;
+text-align: center;
+}
+
+.section h2 {
+color: #d8b56d;
+margin-bottom: 25px;
+}
+
+.products {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+gap: 20px;
+max-width: 1100px;
+margin: auto;
+}
+
+.product {
+background: #202020;
+padding: 12px;
+border: 1px solid #444;
+border-radius: 8px;
+}
+
+.product img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+border-radius: 5px;
+}
+
+.product h3 {
+margin: 12px 0;
+}
+
+.product p {
+color: #ccc;
+margin-bottom: 12px;
+}
+
+.product button {
+width: 100%;
+}
+
+.about {
+background: #1b1b1b;
+line-height: 1.8;
+}
+
+.contact {
+line-height: 2;
+}
+
+.contact a {
+color: #e8c477;
+text-decoration: none;
+}
+
+footer {
+background: black;
+text-align: center;
+padding: 25px;
+color: #aaa;
+font-size: 13px;
+}
+
+.cart {
+position: fixed;
+bottom: 15px;
+right: 15px;
+background: #c6a15b;
+color: black;
+padding: 15px;
+border-radius: 30px;
+font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">OGB LIGHTINGS</div>
+<p>Luxury Lighting • Premium Interiors • Elegance</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<div>
+<h1>Illuminate Your World</h1>
+<p>Discover Luxury Lighting For Beautiful Spaces</p>
+<a href="#products">
+<button>EXPLORE COLLECTION</button>
+</a>
+</div>
+</section>
+
+<section class="section" id="products">
+
+<h2>OUR LUXURY COLLECTION</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1543198126-a8ad8e47fb22?w=600">
+<h3>Luxury Chandeliers</h3>
+<p>Elegant chandelier collections.</p>
+<button onclick="order('Luxury Chandeliers')">ORDER NOW</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600">
+<h3>Pendant Lights</h3>
+<p>Modern pendant lighting designs.</p>
+<button onclick="order('Pendant Lights')">ORDER NOW</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600">
+<h3>Wall Lights</h3>
+<p>Beautiful decorative wall lighting.</p>
+<button onclick="order('Wall Lights')">ORDER NOW</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600">
+<h3>Luxury Interior Lighting</h3>
+<p>Lighting that transforms interiors.</p>
+<button onclick="order('Luxury Interior Lighting')">ORDER NOW</button>
+</div>
+
+</div>
+</section>
+
+<section class="section about" id="about">
+<h2>ABOUT OGB LIGHTINGS</h2>
+<p>
+Welcome to OGB LIGHTINGS, your destination for premium
+lighting solutions and luxury interior lighting.
+</p>
+<p>
+We are committed to bringing elegance, quality and
+modern lighting designs to homes, hotels and businesses.
+</p>
+</section>
+
+<section class="section contact" id="contact">
+<h2>CONTACT OGB LIGHTINGS</h2>
+
+<p>📍 Shop F2101UP, Electrical Section,
+Alaba International Market, Lagos.</p>
+
+<p>📞 07025017763</p>
+
+<p>📧 ogblightings@gmail.com</p>
+
+<p>Instagram: @o.g.b_lighting_interiors</p>
+
+<p>Facebook: OGB electrikal lighting</p>
+
+<p>TikTok: @ogblightings01</p>
+
+<br>
+
+<button onclick="order('General Enquiry')">
+CONTACT US ON WHATSAPP
+</button>
+</section>
+
+<div class="cart">
+🛒 Shopping
+</div>
+
+<footer>
+© 2026 OGB LIGHTINGS.
+All Rights Reserved.
+</footer>
+
+<script>
+function order(product) {
+let message = "Hello OGB LIGHTINGS, I am interested in " + product;
+let url = "https://wa.me/2347025017763?text=" +
+encodeURIComponent(message);
+window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
